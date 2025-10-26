@@ -1,0 +1,35 @@
+.container{
+
+  width: 1000px;
+  background-color:aliceblue;
+  border-top: 2px solid rgb(71, 71, 175);
+  border-radius: 10px;
+}
+.container h1{
+  text-align: center;
+  margin-top: 30px;
+  color:  rgb(71, 71, 175);
+}
+.container .AddNewStudent{
+  margin-left: 40px;
+  background-color: rgb(71, 71, 175);
+  position:relative;
+  margin-bottom: 30px;
+
+}
+.table-content {
+  width: 1000px;
+  margin: 20px auto;
+  display: flex;                /* if you need flex */
+  justify-content: center;
+  align-items: flex-start;      /* <<--- anchor to top so table grows downward only */
+}
+
+table thead tr th{
+  height:40px;
+  width:200px;
+  background-color: rgb(192, 81, 81);
+}
+table tbody tr td {
+  border:2px solid rgb(45, 40, 40)
+}

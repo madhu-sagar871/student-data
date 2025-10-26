@@ -1,0 +1,101 @@
+.container2 {
+  height: 200px;
+  width: 1000px;
+  background-color: aliceblue;
+  border-top: 2px solid rgb(71, 71, 175);
+  border-radius: 10px;
+  margin: 20px auto;
+}
+
+.container2 h1 {
+  text-align: center;
+  margin-top: 30px;
+  margin-bottom: 30px;
+  color: rgb(71, 71, 175);
+}
+
+/* Main form container */
+.createStudent {
+  height: auto;
+  width: 1000px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: aliceblue;
+  border-radius: 10px;
+  padding: 20px 0;
+  margin: 0 auto;
+}
+
+/* Form styling */
+.createStudent form {
+  display: flex;
+  flex-direction: column;
+  font-weight: 600;
+  align-items: flex-start; /* 👈 instead of margin-left */
+}
+
+/* Label styling (important!) */
+.createStudent form label {
+  color: black;
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+/* Input fields */
+.createStudent form input {
+  height: 30px;
+  width: 800px;
+  margin-bottom: 20px;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+  padding-left: 8px;
+  font-size: 15px;
+  outline: none;
+}
+
+.createStudent form input:focus {
+  border-color: rgb(71, 71, 175);
+}
+
+/* Buttons section */
+.createStudent form .buttons {
+  display: flex;
+  justify-content: space-between;
+  width: 430px;
+  background-color: aliceblue;
+  padding-top: 20px;
+}
+
+/* Save button */
+.createStudent form .buttons .save {
+  width: 200px;
+  height: 40px;
+  background-color: rgb(71, 71, 175);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.createStudent form .buttons .save:hover {
+  background-color: rgb(50, 50, 140);
+}
+
+/* Back button */
+.createStudent form .buttons .Back {
+  width: 200px;
+  height: 40px;
+  background-color: brown;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.createStudent form .buttons .Back:hover {
+  background-color: darkred;
+}

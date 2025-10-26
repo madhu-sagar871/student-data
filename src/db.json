@@ -1,0 +1,34 @@
+{
+  "students": [
+    {
+      "id": "102",
+      "name": "madhu",
+      "place": "kithwari",
+      "phone": "8756975432"
+    },
+    {
+      "id": "",
+      "name": "",
+      "place": "",
+      "phone": ""
+    },
+    {
+      "id": "",
+      "name": "",
+      "place": "",
+      "phone": ""
+    },
+    {
+      "id": "",
+      "name": "",
+      "place": "",
+      "phone": ""
+    },
+    {
+      "id": "102",
+      "name": "madhu",
+      "place": "hodal",
+      "phone": "8756975432"
+    }
+  ]
+}
